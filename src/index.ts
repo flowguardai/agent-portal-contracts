@@ -85,7 +85,7 @@ export type TransferredLead = {
 
 export type TransferredLeadRecording = {
   callId: string
-  label: "Pre-Transfer Recording" | "Sales Call Recording"
-  recordingType: "original" | "transfer"
+  label: "Pre-Transfer Recording" | "Verifier Recording" | "Sales Call Recording"
+  recordingType: "original" | "verifier" | "transfer"
   storageId: string
 }
