@@ -143,7 +143,7 @@ export type TransferredLead = {
   verifierVariant: "ai" | "blind"
   signalWireCustomerCallId: string | null
   sold: boolean | null
-  refundState: "kept" | "limbo"
+  refundState: "kept" | "limbo" | "refund_requested"
   isLimbo: boolean
   transferBridgedAt: number
   phoneNumber: string | null
