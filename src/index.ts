@@ -95,6 +95,25 @@ export type CapturedField = {
 
 export type CapturedFieldStatus = "pass" | "fail" | "neutral" | "plain"
 
+export type EnrichedLeadAddress = {
+  streetLine1: string | null
+  city: string | null
+  stateCode: string | null
+  postalCode: string | null
+}
+
+export type EnrichedLeadData = {
+  basis: "identity" | "household"
+  name: string
+  ageRange: string | null
+  gender: string | null
+  addresses: EnrichedLeadAddress[]
+  lineType: string | null
+  carrier: string | null
+  isPrepaid: boolean | null
+  isCommercial: boolean | null
+}
+
 function evaluateCapturedFieldFailValue(
   failValue: FailValue | undefined,
   captured: CapturedFieldValue
